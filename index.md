@@ -3,7 +3,7 @@
 
 <p style="width:970px;">
     <img src="/CY.png" align="right" width="180" hspace="5" vspace="5">
-    中国海洋大学信息科学与工程学部计算机科学与技术学院副教授，硕士生导师。主要研究方向：大规模单/跨模态检索。博士毕业于大连理工大学计算机应用技术专业，导师为<a href="http://faculty.tju.edu.cn/150001/zh_CN/index/31327/list/index.htm">李克秋</a>教授。曾于2017年9月-2018年9月赴美国罗格斯大学(Rutgers University)进行为期一年的博士联合培养，导师为Prof. Ping Li。获得大模型应用高级工程师，人工智能高级工程师，计算机视觉高级工程师，区块链开发高级工程师证书。以第一作者或通讯作者在TIP、TMM、TCSVT、TBD、AAAI、IJCAI等国际高水平期刊和会议上发表论文30余篇。担任IJCV、TPAMI、TIP、TMM、TCSVT、ICLR、ICML、KDD、NIPS、CVPR、MM、AAAI、IJCAI等顶刊顶会审稿人。主持国家自然科学基金青年基金、山东省自然科学基金面上基金、山东省自然科学基金青年基金、中国博士后科学基金面上资助、ISN开放基金等项目，参与多项国家重点研发计划项目、国家科技重大专项项目、国家自然科学基金面上项目。
+    中国海洋大学信息科学与工程学部计算机科学与技术学院副教授，硕士生导师。主要研究方向：大规模跨模态检索，大模型微调，大模型智能体，大模型压缩，类脑认知计算，对抗攻击与防御等。博士毕业于大连理工大学计算机应用技术专业，导师为<a href="http://faculty.tju.edu.cn/150001/zh_CN/index/31327/list/index.htm">李克秋</a>教授。曾于2017年9月-2018年9月赴美国罗格斯大学(Rutgers University)进行为期一年的博士联合培养，导师为Prof. Ping Li。获得大模型应用高级工程师，人工智能高级工程师，计算机视觉高级工程师，区块链开发高级工程师证书。以第一作者或通讯作者在TIP、TMM、TCSVT、TBD、AAAI、IJCAI等国际高水平期刊和会议上发表论文30余篇。担任IJCV、TPAMI、TIP、TMM、TCSVT、ICLR、ICML、KDD、NIPS、CVPR、MM、WWW、AAAI、IJCAI等顶刊顶会审稿人。主持国家自然科学基金青年基金、山东省自然科学基金面上基金、山东省自然科学基金青年基金、中国博士后科学基金面上资助、ISN开放基金等项目，参与多项国家重点研发计划项目、国家科技重大专项项目、国家自然科学基金面上项目。山东省人工智能学会理事，CSIG-机器视觉专委会委员，SDAI-视觉应用与智能技术专委会委员，SDAI-女科学家专委会委员，   
 </p>
 中国海洋大学主页：<a href="https://it.ouc.edu.cn/cy2/main.htm">曹媛</a>     
 Google Scholar Profile: <a href="https://scholar.google.com.hk/citations?hl=zh-CN&view_op=list_works&gmla=AJsN-F5I2hnwaVmz-KcDmafPuf2e4L3EoZlqOtNosaEAJLlHzZsH6w3BO3ATGuSMJqDcwJ0ktSou5rsufyWu9mQSNLyl3yWctfpfrR5sBmMH0y0v5IKuvCw&user=2QD5NiEAAAAJ">Yuan Cao</a>     
@@ -45,13 +45,14 @@ Hashing Link: <a href="https://github.com/caoyuan618/Hashing">Papers+Codes</a>
 
 <!--##
 ## 学生获奖情况   
+2026年12月指导硕士研究生王晨旭、孙亦凡获国家奖学金
 2023年12月指导本科生陈相儒获第二届“清华社杯”大学生算法大赛三等奖    
 2023年12月指导硕士研究生贾文哲获国家奖学金    
 2023年10月指导本科生陈相儒、丁苍巍、洪扬获第四届全国大学生算法设计与编程挑战赛（秋季赛）优秀奖    
 2022年12月指导硕士研究生刘峻玮获国家奖学金-->    
 
 ## 奖励荣誉
-2026年获2025-2026年度教师教学创新大赛一等奖        
+2026年获中国海洋大学2025-2026年度教师教学创新大赛一等奖        
 2026年获大模型应用高级工程师证书               
 2024年获中国海洋大学2024年度课程教学优秀奖      
 2024年获山东省计算机视觉最佳学术论文奖      
@@ -91,7 +92,9 @@ Hashing Link: <a href="https://github.com/caoyuan618/Hashing">Papers+Codes</a>
 
 ## 发表论文（<a href="https://dblp.uni-trier.de/pid/52/4472-5.html">DBLP</a>） 
 \* 通讯作者，\# 共同一作  
-+ **Yuan Cao**, Zifan Liu, Weikang Gao, Jie Gui, Yanwei Yu*. “Long-tailed Approaching Cross-modal Hashing with Multi-expert Collaborative Learning.”, 2026, IEEE Transactions on Image Processing (**SCI一区TOP期刊**, **CCF-A**). <a href="https://ieeexplore.ieee.org/document/11623424">[PDF] <a href="https://github.com/caoyuan618/LACH">[Code] </a>     
++ **Yuan Cao**, Chenxu Wang, Hui Zhang, Hao Fan, Yanwei Yu*. "Enhancing Interactive Hashing Retrieval with Fine-Grained Augmented
+Questioning.", 2027, AAAI Conference on Artificial Intelligence (**AAAI**, **CCF-A**, 接收率=5545/42024=13.2%). <a href="https://github.com/caoyuan618/RIRH">[Code] </a>        
++ **Yuan Cao**, Zifan Liu, Weikang Gao, Jie Gui, Yanwei Yu*. "Long-tailed Approaching Cross-modal Hashing with Multi-expert Collaborative Learning.", 2026, IEEE Transactions on Image Processing (**SCI一区TOP期刊**, **CCF-A**). <a href="https://ieeexplore.ieee.org/document/11623424">[PDF] <a href="https://github.com/caoyuan618/LACH">[Code] </a>     
 + Zifan Liu, **Yuan Cao***, Yifan Sun, Yanwei Yu*, Heng Qi. "Automatic Channel Pruning by Searching with Structure Embedding for Hash
 Network.", 2026, AAAI Conference on Artificial Intelligence (**AAAI**, **CCF-A**, 接收率=4167/23680=17.6%). <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39029">[PDF]<a href="https://github.com/caoyuan618/ACP-SSE">[Code] </a>        
 + Hui Zhang, Weikang Gao, Tao Yang, **Yuan Cao***. "Proxy Zero-Shot Hashing with Multimodal Fusion via Stable Diffusion.", 2026, AAAI Conference on Artificial Intelligence (**AAAI**, **CCF-A**, 接收率=4167/23680=17.6%). <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38247">[PDF]<a href="https://github.com/caoyuan618/PZSH">[Code] </a>        
